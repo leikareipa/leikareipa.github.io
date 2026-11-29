@@ -622,6 +622,15 @@
                             link.click();
                         },
                     }),
+                    w95.widget.desktopIcon({
+                        text: "icafe-legacy.zip",
+                        icon: fileExplorerIcons.zip32,
+                        onActivate() {
+                            const link = document.createElement("a");
+                            link.href = "/desktop/icafe-legacy.zip";
+                            link.click();
+                        },
+                    }),
                 ],
             });
             w95.shell.boot();
